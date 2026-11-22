@@ -10,7 +10,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 function coverHTML(book, cls = '', large = false) {
   const src = large ? (book.coverLarge || book.cover) : book.cover;
   return `<div class="cover${cls ? ' ' + cls : ''}" aria-hidden="true"><span class="cover-mono mono">${esc(monogram(book.title))}</span>`
-    + `${src ? `<img src="${esc(src)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</div>`;
+    + `${src ? `<img src="${esc(src)}" alt="" decoding="async" onerror="this.remove()">` : ''}</div>`;
 }
 
 export function renderProfile(p, nodes = {}) {

@@ -13,7 +13,7 @@ export const shelf = [
   { title: 'Leaders Eat Last', author: 'Simon Sinek', isbn: '9781591848011', status: 'reading', tags: ['leadership','management'] },
   // finished
   { title: 'Meditations', author: 'Marcus Aurelius', isbn: '9780140449334', status: 'read', tags: ['philosophy','stoicism'] },
-  { title: 'How to Survive a Black Hole', author: '', status: 'read', tags: ['space','physics','science'] },
+  { title: 'Black Hole Survival Guide', author: 'Janna Levin', isbn: '9781984899798', status: 'read', tags: ['space','physics','science'] },
   { title: 'The Grand Design', author: 'Stephen Hawking', isbn: '9780553805376', status: 'read', tags: ['physics','cosmology','science'] },
   { title: 'Atomic Habits', author: 'James Clear', isbn: '9780735211292', status: 'read', tags: ['productivity','habits','self-help'] },
   { title: 'The Art of War', author: 'Sun Tzu', isbn: '9780140439199', status: 'read', tags: ['strategy','philosophy'] },
@@ -21,7 +21,7 @@ export const shelf = [
   { title: 'Ikigai', author: 'Héctor García', isbn: '9780143130727', status: 'read', tags: ['philosophy','life','self-help'] },
   { title: 'The 48 Laws of Power', author: 'Robert Greene', isbn: '9780140280197', status: 'read', tags: ['strategy','power','psychology'] },
   { title: 'The Personal MBA', author: 'Josh Kaufman', isbn: '9781591845577', status: 'read', tags: ['business','self-help'] },
-  { title: 'Black Holes', author: 'Brian Cox', isbn: '9780008390686', status: 'read', tags: ['physics','cosmology','science'] },
-  { title: 'To Infinity and Beyond', author: 'Neil deGrasse Tyson', status: 'read', tags: ['space','cosmology','science'] },
-  { title: 'Infinite Cosmos', author: 'Ethan Siegel', status: 'read', tags: ['space','cosmology','science'] },
+  { title: 'Black Holes', author: 'Brian Cox & Jeff Forshaw', isbn: '9780008390648', status: 'read', tags: ['physics','cosmology','science'] },
+  { title: 'To Infinity and Beyond', author: 'Neil deGrasse Tyson', isbn: '9781426223303', status: 'read', tags: ['space','cosmology','science'] },
+  { title: 'Infinite Cosmos', author: 'Ethan Siegel', isbn: '9781426223822', status: 'read', tags: ['space','cosmology','science'] },
 ];

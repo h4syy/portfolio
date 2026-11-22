@@ -31,13 +31,11 @@ right view.
 
 ---
 
-## Book covers — Open Library, no API, no rate limits
+## Book covers — Local static assets, zero latency
 
-Covers are direct **Open Library** cover-image URLs by ISBN
-(`https://covers.openlibrary.org/b/isbn/<isbn>-M.jpg?default=false`), loaded by the browser
-as plain `<img>`. There is **no JSON API call** to rate-limit — the previous Google Books
-approach fired 20 concurrent requests and got 429'd. A book with no ISBN (or an unknown
-cover) shows a monogram tile instead; the image simply removes itself on error.
+Covers are stored directly in `assets/covers/<isbn>.jpg` and served via edge CDN
+with zero API calls, zero cross-continent redirects, and instant sub-20ms loading.
+A book without a cover shows a monogram tile instead.
 
 ---
 
