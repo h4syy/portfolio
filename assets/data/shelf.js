@@ -12,6 +12,7 @@ export const shelf = [
   { title: 'Norwegian Wood', author: 'Haruki Murakami', isbn: '9780375704024', status: 'reading', tags: ['fiction','literary'] },
   { title: 'Leaders Eat Last', author: 'Simon Sinek', isbn: '9781591848011', status: 'reading', tags: ['leadership','management'] },
   // finished
+  { title: 'The Metamorphosis', author: 'Franz Kafka', isbn: '9780486290300', status: 'read', tags: ['fiction','classic','existentialism'] },
   { title: 'Meditations', author: 'Marcus Aurelius', isbn: '9780140449334', status: 'read', tags: ['philosophy','stoicism'] },
   { title: 'Black Hole Survival Guide', author: 'Janna Levin', isbn: '9781984899798', status: 'read', tags: ['space','physics','science'] },
   { title: 'The Grand Design', author: 'Stephen Hawking', isbn: '9780553805376', status: 'read', tags: ['physics','cosmology','science'] },
