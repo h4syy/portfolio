@@ -41,21 +41,17 @@ cover) shows a monogram tile instead; the image simply removes itself on error.
 
 ---
 
-## Run & test
+## Local preview
 
-Vercel Web Analytics is loaded through `assets/js/analytics.js` on the two production
+Vercel Web Analytics is loaded through `assets/js/analytics.js` on production
 domain names only. Local and Vercel preview visits are excluded. The hash-switched
 Work, FLUX, and Reading views appear as `/`, `/flux`, and `/reading` in analytics;
-these are reporting paths, not additional website routes. Article and game visits use
+these are reporting paths, not additional website routes. Article visits use
 their actual paths. Web Analytics must be enabled for the Vercel project.
 
 ```bash
 python -m http.server 8000        # then open http://localhost:8000
-node --test test/*.mjs            # NOTE: `node --test test/` is broken on Node 22 — use the glob
 ```
-
-Tests cover `storage.js`, `books.js` (cover URLs + local mapping), and `main.js` rendering
-(profile, currently-reading, bookshelf, panel).
 
 ---
 
@@ -64,7 +60,7 @@ Tests cover `storage.js`, `books.js` (cover URLs + local mapping), and `main.js`
 ```
 index.html              # the three-view shell
 404.html                # orphaned-node page
-flux/                    # blog posts (Carbon-styled articles)
+flux/                   # blog posts (Carbon-styled articles)
 assets/
   site.css
   data/
@@ -72,9 +68,5 @@ assets/
     posts.js            # FLUX: post index
     shelf.js            # Reading: book shelf
   js/
-    storage.js  books.js  main.js
-test/  *.mjs             # node --test suite (no browser needed)
+    storage.js  books.js  main.js  analytics.js
 ```
-
-`game.html`, `arcade.html`, `starfall.html`, and the old `blog/` essay remain in the repo but
-are unlinked from the site.
