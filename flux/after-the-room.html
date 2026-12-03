@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>After the Room, Yash Paudel</title>
+  <meta name="description" content="Downloads, open-source attention, and why knowing people use what you build still doesn’t tell you what comes next." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/js/analytics.js"></script>
+</head>
+<body class="article-page">
+  <a class="skip" href="#article">Skip to article</a>
+  <div id="progress"></div>
+  <nav class="article-nav" aria-label="Article navigation">
+    <a href="../index.html#work" class="a-logo">Yash Paudel</a>
+    <a href="../index.html#flux" class="a-back">← FLUX</a>
+  </nav>
+
+  <main id="article" tabindex="-1"><article>
+    <div class="post-meta">
+      <span class="post-tag">Open Source</span>
+      <span>December 2026</span>
+      <span>· 1 min read</span>
+    </div>
+
+    <h1>After the Room</h1>
+
+    <p>
+      “What’s next?”
+    </p>
+
+    <p>
+      The question came up at a small gathering. I’d been talking about building AI for a fintech
+      in Nepal. I’d also mentioned some
+      <a href="https://ampixa.com" target="_blank" rel="noopener">open-source work</a>
+      I do with a small team. A few people had been impressed by the downloads. One of them wanted
+      to know what we planned to do with that attention.
+    </p>
+
+    <p>
+      “We’re exploring,” I said. Then I went back to talking about fintech, where I had more to
+      say than anyone had asked for.
+    </p>
+
+    <p>
+      There, I can usually tell what needs doing. A system has to stay up. A model I’d like to
+      try won’t fit on the hardware we have. Sometimes the most useful thing I do all week has
+      nothing to do with a model. I lead an AI team, but I can still spend a very satisfying
+      afternoon making a service boring and reliable, so it stops breaking and waking engineers
+      up.
+    </p>
+
+    <p>
+      The open-source work doesn’t hand you that clarity. People download what we make—some out
+      of curiosity, some to build into things they use every day. I know that much. Still,
+      knowing it doesn’t tell me what to build next, and refreshing the page doesn’t turn
+      attention into direction.
+    </p>
+
+    <p>
+      On the way home I came up with a few better answers. They were mostly longer. By the time
+      I got home, I’d stopped rehearsing an answer for a room I’d already left. The question was
+      more interesting without an audience.
+    </p>
+
+    <div class="post-author">
+      <div class="author-avatar">YP</div>
+      <div>
+        <div class="author-name">Yash Paudel</div>
+        <div class="author-role">AI Software Engineer · Nepal</div>
+      </div>
+    </div>
+
+    <div class="post-nav">
+      <a href="../index.html#flux">← Back to FLUX</a>
+      <a href="../index.html#work">yashpaudel.com.np</a>
+    </div>
+  </article></main>
+
+  <script>
+    const bar = document.getElementById('progress');
+    function upd() {
+      const h = document.documentElement;
+      const p = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+      bar.style.width = Math.min(100, p * 100) + '%';
+    }
+    addEventListener('scroll', upd, { passive: true });
+    upd();
+  </script>
+</body>
+</html>

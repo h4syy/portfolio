@@ -8,9 +8,10 @@ export const profile = {
   links: {
     github: 'https://github.com/h4syy',
     linkedin: 'https://www.linkedin.com/in/yashpaudel/',
+    ampixa: 'https://ampixa.com',
     email: 'mailto:yashpaudel10@gmail.com',
   },
-  stack: ['KYC & biometrics', 'Agentic systems', 'Full-duplex voice'],
+  stack: ['KYC & biometrics', 'Agentic systems', 'Full-duplex voice', 'Speech & Edge AI'],
 };
 
 // "Where I can help": the operational substance that does the lead-gen.
@@ -36,6 +37,14 @@ export const experience = [
     period: 'Present',
     summary: 'Leading the AI Center of Excellence at IME Khalti Limited. My engineering expertise spans AI agents, model integration, autonomous voice, and KYC and biometrics.',
     tags: ['Python · FastAPI', 'Docker', 'KYC / Identity', 'Applied AI'],
+  },
+  {
+    role: 'Co-Founder',
+    org: 'Ampixa Labs',
+    url: 'https://ampixa.com',
+    period: 'Present',
+    summary: 'Co-founded a research & technology lab engineering speech, reading, and language tools tailored for Nepali and regional languages of Nepal. Built ultra-compact on-device models including sanoTTS (sub-2.5M parameter neural TTS) and Ratna (~35 MB streaming in-browser ASR).',
+    tags: ['Speech AI · TTS / ASR', 'Edge & On-Device AI', 'Nepali NLP', 'Open Source'],
   },
   {
     role: 'AI Research Lead',

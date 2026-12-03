@@ -26,12 +26,14 @@ export function renderProfile(p, nodes = {}) {
   }
   if (tagEl) tagEl.innerHTML = esc(p.tagline).replace(/real world\.$/, '<em>real world.</em>');
   if (aboutEl) aboutEl.textContent = p.about || '';
-  if (linksEl) linksEl.innerHTML = ['email', 'github', 'linkedin'].filter(k => p.links?.[k])
-    .map(k => {
-      const href = p.links[k];
-      const labels = { email: 'Let’s talk', github: 'GitHub', linkedin: 'LinkedIn' };
-      return `<a${k === 'email' ? ' class="link-primary"' : ''} href="${esc(href)}"${href.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${labels[k]}${k !== 'email' ? '<span class="link-arrow" aria-hidden="true">↗</span>' : ''}</a>`;
-    }).join('');
+  if (linksEl) {
+    const labels = { email: 'Let’s talk', github: 'GitHub', linkedin: 'LinkedIn', ampixa: 'Ampixa' };
+    linksEl.innerHTML = ['email', 'github', 'linkedin', 'ampixa'].filter(k => p.links?.[k])
+      .map(k => {
+        const href = p.links[k];
+        return `<a${k === 'email' ? ' class="link-primary"' : ''} href="${esc(href)}"${href.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${labels[k] || k}${k !== 'email' ? '<span class="link-arrow" aria-hidden="true">↗</span>' : ''}</a>`;
+      }).join('');
+  }
   const stackEl = nodes.stackEl || document.getElementById('stack');
   if (stackEl && p.stack) stackEl.innerHTML = p.stack.map(s => `<span class="chip">${esc(s)}</span>`).join('');
 }
@@ -152,7 +154,10 @@ export function renderExperience(items, el) {
   if (!el) return;
   el.innerHTML = (items || []).map(x => `
     <article class="xp">
-      <div class="xp-head"><h3>${esc(x.role)}<span class="xp-org">${esc(x.org)}</span></h3><span class="xp-period mono">${esc(x.period)}</span></div>
+      <div class="xp-head">
+        <h3>${esc(x.role)}<span class="xp-org">${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.org)} <span class="link-arrow" aria-hidden="true">↗</span></a>` : esc(x.org)}</span></h3>
+        <span class="xp-period mono">${esc(x.period)}</span>
+      </div>
       <p class="xp-summary">${esc(x.summary)}</p>
       <div class="chips">${(x.tags||[]).map(t=>`<span class="chip">${esc(t)}</span>`).join('')}</div>
     </article>`).join('');
