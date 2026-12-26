@@ -9,9 +9,9 @@ export const shelf = [
   { title: 'Homo Deus', author: 'Yuval Noah Harari', isbn: '9780062464316', status: 'reading', tags: ['history','future','society'] },
   { title: 'Eat That Frog', author: 'Brian Tracy', isbn: '9781626569416', status: 'reading', tags: ['productivity','self-help'] },
   { title: 'High Output Management', author: 'Andrew S. Grove', isbn: '9780679762881', status: 'reading', tags: ['management','business'] },
-  { title: 'Norwegian Wood', author: 'Haruki Murakami', isbn: '9780375704024', status: 'reading', tags: ['fiction','literary'] },
   { title: 'Leaders Eat Last', author: 'Simon Sinek', isbn: '9781591848011', status: 'reading', tags: ['leadership','management'] },
   // finished
+  { title: 'Norwegian Wood', author: 'Haruki Murakami', isbn: '9780375704024', status: 'read', tags: ['fiction','literary'] },
   { title: 'The Metamorphosis', author: 'Franz Kafka', isbn: '9780486290300', status: 'read', tags: ['fiction','classic','existentialism'] },
   { title: 'Meditations', author: 'Marcus Aurelius', isbn: '9780140449334', status: 'read', tags: ['philosophy','stoicism'] },
   { title: 'Black Hole Survival Guide', author: 'Janna Levin', isbn: '9781984899798', status: 'read', tags: ['space','physics','science'] },
