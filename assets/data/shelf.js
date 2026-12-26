@@ -10,8 +10,8 @@ export const shelf = [
   { title: 'Eat That Frog', author: 'Brian Tracy', isbn: '9781626569416', status: 'reading', tags: ['productivity','self-help'] },
   { title: 'High Output Management', author: 'Andrew S. Grove', isbn: '9780679762881', status: 'reading', tags: ['management','business'] },
   { title: 'Leaders Eat Last', author: 'Simon Sinek', isbn: '9781591848011', status: 'reading', tags: ['leadership','management'] },
-  { title: 'The Trial', author: 'Franz Kafka', status: 'reading', tags: ['fiction','classic','existentialism'] },
-  { title: 'Notes from the Underground', author: 'Fyodor Dostoevsky', status: 'reading', tags: ['fiction','classic','philosophy'] },
+  { title: 'The Trial', author: 'Franz Kafka', isbn: '9780805209990', status: 'reading', tags: ['fiction','classic','existentialism'] },
+  { title: 'Notes from the Underground', author: 'Fyodor Dostoevsky', isbn: '9789362140968', status: 'reading', tags: ['fiction','classic','philosophy'] },
   // finished
   { title: 'Norwegian Wood', author: 'Haruki Murakami', isbn: '9780375704024', status: 'read', tags: ['fiction','literary'] },
   { title: 'The Metamorphosis', author: 'Franz Kafka', isbn: '9780486290300', status: 'read', tags: ['fiction','classic','existentialism'] },
