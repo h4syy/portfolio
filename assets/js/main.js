@@ -80,21 +80,18 @@ export function renderCurrentlyReading(books) {
 }
 
 // Currently-reading has its own section above the shelf, so the bookshelf is just the rest.
-const GROUPS = [['read','Read'],['want','Want to read']];
 function stars(r) { return r ? '★'.repeat(r) + '☆'.repeat(5 - r) : ''; }
 export function renderList(books) {
-  return GROUPS.map(([key, label]) => {
-    const items = books.filter(b => b.status === key);
-    if (!items.length) return '';
-    const cards = items.map(b => `
+  const items = books.filter(b => b.status === 'read' || b.status === 'want');
+  if (!items.length) return '';
+  const cards = items.map(b => `
       <article class="book-card" data-key="${esc(b.key ?? b.isbn ?? '')}" tabindex="0" role="button" aria-label="${esc(b.title)}" aria-haspopup="dialog">
         ${coverHTML(b)}
         <div class="bc-body"><h4>${esc(b.title)}</h4><p class="dim">${esc(b.authors||'')}</p>
         ${b.rating ? `<p class="rating" aria-label="${b.rating} out of 5">${stars(b.rating)}</p>` : ''}
         <p class="review">${esc(b.review || b.note || '')}</p></div>
       </article>`).join('');
-    return `<div class="group"><h3 class="group-h">${label}</h3><div class="card-grid">${cards}</div></div>`;
-  }).join('');
+  return `<div class="card-grid">${cards}</div>`;
 }
 
 let panelTrigger = null;

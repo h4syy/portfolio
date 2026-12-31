@@ -23,8 +23,14 @@ export const shelf = [
   { title: 'Sapiens', author: 'Yuval Noah Harari', isbn: '9780062316097', status: 'read', tags: ['history','society'] },
   { title: 'Ikigai', author: 'Héctor García', isbn: '9780143130727', status: 'read', tags: ['philosophy','life','self-help'] },
   { title: 'The 48 Laws of Power', author: 'Robert Greene', isbn: '9780140280197', status: 'read', tags: ['strategy','power','psychology'] },
-  { title: 'The Personal MBA', author: 'Josh Kaufman', isbn: '9781591845577', status: 'read', tags: ['business','self-help'] },
+  { title: 'The Personal MBA', author: 'Josh Kaufman', isbn: '9780670919536', status: 'read', tags: ['business','self-help'] },
   { title: 'Black Holes', author: 'Brian Cox & Jeff Forshaw', isbn: '9780008390648', status: 'read', tags: ['physics','cosmology','science'] },
   { title: 'To Infinity and Beyond', author: 'Neil deGrasse Tyson', isbn: '9781426223303', status: 'read', tags: ['space','cosmology','science'] },
   { title: 'Infinite Cosmos', author: 'Ethan Siegel', isbn: '9781426223822', status: 'read', tags: ['space','cosmology','science'] },
+  // on the bookshelf (unread)
+  { title: 'The Subtle Art of Not Giving a F*ck', author: 'Mark Manson', isbn: '9780062457714', status: 'want', tags: ['self-help','philosophy'] },
+  { title: 'Black Holes and Baby Universes', author: 'Stephen Hawking', isbn: '9780553374117', status: 'want', tags: ['physics','cosmology','essays'] },
+  { title: 'The Art of Seduction', author: 'Robert Greene', isbn: '9780142001196', status: 'want', tags: ['psychology','strategy'] },
+  { title: 'The Theory of Everything', author: 'Stephen Hawking', isbn: '9788179925911', status: 'want', tags: ['physics','cosmology','science'] },
+  { title: 'The Greatest Speeches of Abraham Lincoln', author: 'Maureen Harrison & Steve Gilbert (eds.)', isbn: '9788184958515', status: 'want', tags: ['history','speeches','politics'] },
 ];
